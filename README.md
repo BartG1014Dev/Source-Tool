@@ -22,7 +22,7 @@
 
 ## Output Path
 
-The `source` tool extracts and saves the generated files to the following directory:
+The `source tool` extracts and saves the generated files to the following directory:
 
 - **Default Output Path:** `/storage/emulated/0/Download/`
   
