@@ -17,6 +17,17 @@
 
 **[Download the latest APK](https://github.com/BartG1014Dev/Source-Tool/releases/tag/V1.5.0)** (Android 10 or newer)
 
+---
+
+
+## Output Path
+
+The `source` tool extracts and saves the generated files to the following directory:
+
+- **Default Output Path:** `/storage/emulated/0/Download/`
+  
+---
+
 
 ## 📌 Overview
 
