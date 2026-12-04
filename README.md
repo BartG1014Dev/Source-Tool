@@ -5,9 +5,10 @@
 **An all-in-one utility for viewing, extracting, decompiling, and compiling Source Engine game files and assets**
 
 ![Engine](https://img.shields.io/badge/Engine-Source%20Engine-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active%20Development-brightgreen?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Cross--Platform-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-V1.5.0%20Beta-yellow?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Android%20%2B10-brightgreen?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
+
 
 </div>
 
