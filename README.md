@@ -13,6 +13,10 @@
 
 ---
 
+
+**[Download the latest APK](https://github.com/BartG1014Dev/Source-Tool/releases/tag/V1.5.0)** (Android 10 or newer)
+
+
 ## 📌 Overview
 
 **Source Tool** is built for developers and modders working with games powered by the **Source Engine** and sharing the same core engine architecture. Instead of juggling separate utilities and complex workflows, it brings asset viewing, file extraction, decompiling, and compiling together in one place.
