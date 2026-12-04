@@ -52,3 +52,7 @@ The **Viewer** lets you inspect and preview supported Source Engine files and as
 ### 5. 🧩 GMA Extractor
 **GMA** (`Garry's Mod Addon`) files are package archives used for **Garry's Mod** addons and Workshop content.
 * **Why use it:** Unpack `.gma` files to explore their contents, review folder structure, or extract assets for modding and reference.
+
+## 💬 Support & Bug Reports
+
+Need help or found a bug in **Source Tool**? Check out [SUPPORT.md](SUPPORT.md) for how to reach out via Discord.
